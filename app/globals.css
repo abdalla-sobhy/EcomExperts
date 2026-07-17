@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-wyze-purple: #4e2fd2;
+  --color-wyze-purple-border: rgba(78, 47, 210, 0.7);
+
+  --color-panel: #edf4ff;
+  --color-ink: #0b0d10;
+  --color-title: #1f1f1f;
+  --color-body: rgba(31, 31, 31, 0.75);
+
+  --color-shade-200: #f0f4f7;
+  --color-shade-300: #e6ebf0;
+  --color-shade-400: #ced6de;
+  --color-shade-500: #a8b2bd;
+  --color-shade-600: #6f7882;
+
+  --color-eyebrow: #484848;
+  --color-price: #575757;
+  --color-strike: #d8392b;
+  --color-success: #0aa288;
+  --color-chip-active-bg: rgba(29, 240, 187, 0.04);
+  --color-chip-border: #cccccc;
+  --color-link: #0000ee;
+  --color-disabled: #f1f1f2;
+
+  --font-sans: var(--font-gilroy), ui-sans-serif, system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  height: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
