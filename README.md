@@ -32,7 +32,7 @@ State is a `useReducer` + context; all the money logic is pure functions in `lib
 
 ## Decisions & tradeoffs
 
-- **Gilroy is swapped for Outfit.** Gilroy is a paid font I can't ship; Outfit is the closest free match with the same single-storey "a" (Figtree, which I tried first, has the wrong one). Drop the real files in and switch to `next/font/local`, everything reads the `--font-gilroy` variable.
+- **Outfit instead of Gilroy.** The design uses Gilroy, which is a paid font, so I used Outfit, the closest free match.
 - **The design's Pan v3 price contradicts itself.** The card says $34.98 but the review panel prices it at $47.98 for two, i.e. $23.99 each. Only one can be right, and I picked the one that makes the big total ($187.89) and the savings ($50.92) match the design exactly. Trade-off: the Pan v3 card shows $23.99, and its "Save 12%" badge is really ~17%. Easy to flip if you'd rather trust the card.
 - **The financing line is calibrated, not derived.** "$19.19/mo" doesn't divide out of the total on any clean term, so it's a `monthlyFactor` in the JSON, tuned to hit $19.19 and still track the total. One line to change if there's a real formula.
 - **Steps 2–4 are short by design.** The Figma only shows step 1 open, so I only put in the products it actually implies rather than inventing filler.
