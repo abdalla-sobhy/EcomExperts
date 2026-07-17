@@ -37,6 +37,6 @@ State is a `useReducer` + context; all the money logic is pure functions in `lib
 - **The financing line is calibrated, not derived.** "$19.19/mo" doesn't divide out of the total on any clean term, so it's a `monthlyFactor` in the JSON, tuned to hit $19.19 and still track the total. One line to change if there's a real formula.
 - **Steps 2–4 are short by design.** The Figma only shows step 1 open, so I only put in the products it actually implies rather than inventing filler.
 
-## What I didn't do
+## Notes
 
-No automated tests. I verified everything by driving the real page (variant counts, stepper sync, save/reload, responsive from 360–1600), but `pricing.ts` is pure and is where the arithmetic subtlety lives, so a few unit tests over it would be the obvious next step.
+Everything in the brief is done. I verified it by driving the real page — variant counts, stepper sync, save/reload, responsive from 360–1600 — rather than by eye. There are no automated tests (they weren't part of the brief); if I took it further, a few unit tests over `pricing.ts` would be the natural next step, since it's pure and it's where the arithmetic subtlety lives.
