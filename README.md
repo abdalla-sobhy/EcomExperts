@@ -36,7 +36,3 @@ State is a `useReducer` + context; all the money logic is pure functions in `lib
 - **The design's Pan v3 price contradicts itself.** The card says $34.98 but the review panel prices it at $47.98 for two, i.e. $23.99 each. Only one can be right, and I picked the one that makes the big total ($187.89) and the savings ($50.92) match the design exactly. Trade-off: the Pan v3 card shows $23.99, and its "Save 12%" badge is really ~17%. Easy to flip if you'd rather trust the card.
 - **The financing line is calibrated, not derived.** "$19.19/mo" doesn't divide out of the total on any clean term, so it's a `monthlyFactor` in the JSON, tuned to hit $19.19 and still track the total. One line to change if there's a real formula.
 - **Steps 2–4 are short by design.** The Figma only shows step 1 open, so I only put in the products it actually implies rather than inventing filler.
-
-## Notes
-
-Everything in the brief is done. I verified it by driving the real page — variant counts, stepper sync, save/reload, responsive from 360–1600 — rather than by eye. There are no automated tests (they weren't part of the brief); if I took it further, a few unit tests over `pricing.ts` would be the natural next step, since it's pure and it's where the arithmetic subtlety lives.
